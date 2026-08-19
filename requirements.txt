@@ -3,3 +3,7 @@ rdflib>=7.0.0
 networkx>=3.0
 pyvis>=0.3.2
 matplotlib
+pandas
+transformers
+torch
+accelerate

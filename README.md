@@ -57,7 +57,7 @@ source venv/bin/activate  # On Windows: venv\Scripts\activate
 
 3. **Install dependencies:**
 ```bash
-pip install streamlit rdflib networkx pyvis
+python3 -m pip install streamlit rdflib networkx pyvis matplotlib pandas transformers torch accelerate
 
 ```
 
@@ -73,7 +73,7 @@ pip install -r requirements.txt
 Launch the Streamlit app with the following command:
 
 ```bash
-streamlit run poc3_grafo.py
+python3 -m streamlit run main.py
 
 ```
 
